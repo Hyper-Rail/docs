@@ -4134,9 +4134,8 @@
         "required": [
           "sourceCurrency",
           "destinationCurrency",
-          "totalAmount",
-          "fulfillmentType",
-          "providers"
+          "amount",
+          "amountDirection"
         ],
         "properties": {
           "sourceCurrency": {
